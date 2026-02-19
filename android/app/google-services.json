@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "168007796312",
+    "project_id": "testing-proj-3f4c0",
+    "storage_bucket": "testing-proj-3f4c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168007796312:android:b2658fa8904644271dec2d",
+        "android_client_info": {
+          "package_name": "com.location.tracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ9HIOVVfN_TOIERdIfmrfUuyNQSgYFzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168007796312:android:e5e80e8a7f406cb81dec2d",
+        "android_client_info": {
+          "package_name": "com.task.foodpandaclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ9HIOVVfN_TOIERdIfmrfUuyNQSgYFzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168007796312:android:40c71267f170ca5e1dec2d",
+        "android_client_info": {
+          "package_name": "com.ticketaddmobile.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ9HIOVVfN_TOIERdIfmrfUuyNQSgYFzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
