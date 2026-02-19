@@ -358,7 +358,7 @@ class HomeView extends GetView<HomeController> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Expanded(
-              flex: 5,
+              flex: 4,
               child: Stack(
                 children: [
                   ClipRRect(
@@ -426,7 +426,7 @@ class HomeView extends GetView<HomeController> {
             Expanded(
               flex: 3,
               child: Padding(
-                padding: const EdgeInsets.all(12.0),
+                padding: const EdgeInsets.symmetric(horizontal: 12.0),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -443,7 +443,7 @@ class HomeView extends GetView<HomeController> {
                             fontSize: 16,
                           ),
                         ),
-                        const SizedBox(height: 4),
+                      
                         Text(
                           item.description,
                           maxLines: 1,
@@ -453,9 +453,8 @@ class HomeView extends GetView<HomeController> {
                             fontSize: 12,
                           ),
                         ),
-                      ],
-                    ),
-                    Row(
+  const SizedBox(height: 8),
+                        Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Text(
@@ -467,6 +466,7 @@ class HomeView extends GetView<HomeController> {
                           ),
                         ),
                         InkWell(
+                          
                           onTap: () {
                             // Quick add button logic remains same
                             Get.find<HomeController>().addToCart(item);
@@ -486,7 +486,10 @@ class HomeView extends GetView<HomeController> {
                         ),
                       ],
                     ),
-                  ],
+                 
+                      ],
+                    ),
+                     ],
                 ),
               ),
             ),
